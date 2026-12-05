@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T13:35:42.821Z",
+  "checked_at": "2026-12-05T09:40:49.182Z",
   "source": "GitHub REST API (api.github.com)；版本展示由 Shields.io 渲染",
   "repo": "tesesonfire/awesome-dev-toolchain-releases",
   "tool_count": 18,
@@ -73,9 +73,9 @@
     {
       "repo": "pnpm/pnpm",
       "category": "Node.js 工具链",
-      "tag": "v12.26.0",
-      "published_at": "2026-12-02T00:41:13Z",
-      "release_url": "https://github.com/pnpm/pnpm/releases/tag/v12.26.0",
+      "tag": "v12.27.0",
+      "published_at": "2026-12-04T14:07:33Z",
+      "release_url": "https://github.com/pnpm/pnpm/releases/tag/v12.27.0",
       "badge_url": "https://img.shields.io/github/v/release/pnpm/pnpm?sort=semver&display_name=tag",
       "issue": null,
       "stale": false,
@@ -84,9 +84,9 @@
     {
       "repo": "astral-sh/uv",
       "category": "Python 工具链",
-      "tag": "0.13.12",
-      "published_at": "2026-12-01T22:25:48Z",
-      "release_url": "https://github.com/astral-sh/uv/releases/tag/0.13.12",
+      "tag": "0.13.13",
+      "published_at": "2026-12-04T15:28:05Z",
+      "release_url": "https://github.com/astral-sh/uv/releases/tag/0.13.13",
       "badge_url": "https://img.shields.io/github/v/release/astral-sh/uv?sort=semver&display_name=tag",
       "issue": null,
       "stale": false,
