@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T03:07:48.090Z",
+  "checked_at": "2026-12-09T00:16:32.849Z",
   "source": "GitHub REST API (api.github.com)；版本展示由 Shields.io 渲染",
   "repo": "tesesonfire/awesome-dev-toolchain-releases",
   "tool_count": 18,
@@ -18,8 +18,8 @@
     {
       "repo": "golang/go",
       "category": "语言运行时",
-      "tag": "go1.27.4",
-      "published_at": "2026-11-10T16:47:23Z",
+      "tag": "go1.27.5",
+      "published_at": "2026-12-08T16:43:44Z",
       "release_url": "https://github.com/golang/go/tags",
       "badge_url": "https://img.shields.io/github/v/tag/golang/go?sort=semver&display_name=tag",
       "issue": null,
@@ -29,8 +29,8 @@
     {
       "repo": "python/cpython",
       "category": "语言运行时",
-      "tag": "v3.15.2",
-      "published_at": "2026-10-25T16:57:52Z",
+      "tag": "v3.15.3",
+      "published_at": "2026-12-08T12:07:03Z",
       "release_url": "https://github.com/python/cpython/tags",
       "badge_url": "https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Ftesesonfire%2Fawesome-dev-toolchain-releases%2Fmain%2Fdata%2Fbadges%2Fpython-cpython.json",
       "issue": null,
