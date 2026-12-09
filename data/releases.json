@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T00:16:32.849Z",
+  "checked_at": "2026-12-09T13:27:39.540Z",
   "source": "GitHub REST API (api.github.com)；版本展示由 Shields.io 渲染",
   "repo": "tesesonfire/awesome-dev-toolchain-releases",
   "tool_count": 18,
@@ -46,7 +46,7 @@
       "badge_url": "https://img.shields.io/github/v/release/nodejs/node?sort=semver&display_name=tag",
       "issue": null,
       "stale": false,
-      "note": "GitHub /releases/latest 指向 v26.14.0"
+      "note": "GitHub /releases/latest 指向 v26.15.0"
     },
     {
       "repo": "oven-sh/bun",
@@ -62,9 +62,9 @@
     {
       "repo": "denoland/deno",
       "category": "语言运行时",
-      "tag": "v2.9.8",
-      "published_at": "2026-10-21T15:28:53Z",
-      "release_url": "https://github.com/denoland/deno/releases/tag/v2.9.8",
+      "tag": "v2.9.9",
+      "published_at": "2026-12-09T10:38:30Z",
+      "release_url": "https://github.com/denoland/deno/releases/tag/v2.9.9",
       "badge_url": "https://img.shields.io/github/v/release/denoland/deno?sort=semver&display_name=tag",
       "issue": null,
       "stale": false,
