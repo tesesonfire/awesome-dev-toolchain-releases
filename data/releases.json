@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T04:29:56.986Z",
+  "checked_at": "2026-12-11T06:45:35.656Z",
   "source": "GitHub REST API (api.github.com)；版本展示由 Shields.io 渲染",
   "repo": "tesesonfire/awesome-dev-toolchain-releases",
   "tool_count": 18,
@@ -79,14 +79,14 @@
       "badge_url": "https://img.shields.io/github/v/release/pnpm/pnpm?sort=semver&display_name=tag",
       "issue": null,
       "stale": false,
-      "note": null
+      "note": "GitHub /releases/latest 指向 v11.29.1"
     },
     {
       "repo": "astral-sh/uv",
       "category": "Python 工具链",
-      "tag": "0.13.13",
-      "published_at": "2026-12-04T15:28:05Z",
-      "release_url": "https://github.com/astral-sh/uv/releases/tag/0.13.13",
+      "tag": "0.13.14",
+      "published_at": "2026-12-10T15:16:26Z",
+      "release_url": "https://github.com/astral-sh/uv/releases/tag/0.13.14",
       "badge_url": "https://img.shields.io/github/v/release/astral-sh/uv?sort=semver&display_name=tag",
       "issue": null,
       "stale": false,
@@ -128,9 +128,9 @@
     {
       "repo": "cli/cli",
       "category": "GitHub 生态",
-      "tag": "v2.106.1",
-      "published_at": "2026-12-04T00:13:44Z",
-      "release_url": "https://github.com/cli/cli/releases/tag/v2.106.1",
+      "tag": "v2.107.0",
+      "published_at": "2026-12-10T22:12:56Z",
+      "release_url": "https://github.com/cli/cli/releases/tag/v2.107.0",
       "badge_url": "https://img.shields.io/github/v/release/cli/cli?sort=semver&display_name=tag",
       "issue": null,
       "stale": false,
