@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T10:57:23.204Z",
+  "checked_at": "2026-12-16T06:45:03.181Z",
   "source": "GitHub REST API (api.github.com)；版本展示由 Shields.io 渲染",
   "repo": "tesesonfire/awesome-dev-toolchain-releases",
   "tool_count": 18,
@@ -84,9 +84,9 @@
     {
       "repo": "astral-sh/uv",
       "category": "Python 工具链",
-      "tag": "0.13.15",
-      "published_at": "2026-12-12T10:36:16Z",
-      "release_url": "https://github.com/astral-sh/uv/releases/tag/0.13.15",
+      "tag": "0.13.16",
+      "published_at": "2026-12-16T03:51:36Z",
+      "release_url": "https://github.com/astral-sh/uv/releases/tag/0.13.16",
       "badge_url": "https://img.shields.io/github/v/release/astral-sh/uv?sort=semver&display_name=tag",
       "issue": null,
       "stale": false,
