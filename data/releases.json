@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T21:53:34.478Z",
+  "checked_at": "2026-12-17T07:41:17.452Z",
   "source": "GitHub REST API (api.github.com)；版本展示由 Shields.io 渲染",
   "repo": "tesesonfire/awesome-dev-toolchain-releases",
   "tool_count": 18,
@@ -73,13 +73,13 @@
     {
       "repo": "pnpm/pnpm",
       "category": "Node.js 工具链",
-      "tag": "v12.29.0",
-      "published_at": "2026-12-10T00:48:31Z",
-      "release_url": "https://github.com/pnpm/pnpm/releases/tag/v12.29.0",
+      "tag": "v12.30.0",
+      "published_at": "2026-12-16T23:43:32Z",
+      "release_url": "https://github.com/pnpm/pnpm/releases/tag/v12.30.0",
       "badge_url": "https://img.shields.io/github/v/release/pnpm/pnpm?sort=semver&display_name=tag",
       "issue": null,
       "stale": false,
-      "note": "GitHub /releases/latest 指向 v11.29.1"
+      "note": null
     },
     {
       "repo": "astral-sh/uv",
