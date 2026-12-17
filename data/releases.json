@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T07:41:17.452Z",
+  "checked_at": "2026-12-17T18:35:33.997Z",
   "source": "GitHub REST API (api.github.com)；版本展示由 Shields.io 渲染",
   "repo": "tesesonfire/awesome-dev-toolchain-releases",
   "tool_count": 18,
@@ -46,7 +46,7 @@
       "badge_url": "https://img.shields.io/github/v/release/nodejs/node?sort=semver&display_name=tag",
       "issue": null,
       "stale": false,
-      "note": "GitHub /releases/latest 指向 v27.0.0-alpha.0.3.0"
+      "note": "GitHub /releases/latest 指向 v27.0.0-alpha.0.4.0"
     },
     {
       "repo": "oven-sh/bun",
@@ -73,9 +73,9 @@
     {
       "repo": "pnpm/pnpm",
       "category": "Node.js 工具链",
-      "tag": "v12.30.0",
-      "published_at": "2026-12-16T23:43:32Z",
-      "release_url": "https://github.com/pnpm/pnpm/releases/tag/v12.30.0",
+      "tag": "v12.30.1",
+      "published_at": "2026-12-17T08:34:33Z",
+      "release_url": "https://github.com/pnpm/pnpm/releases/tag/v12.30.1",
       "badge_url": "https://img.shields.io/github/v/release/pnpm/pnpm?sort=semver&display_name=tag",
       "issue": null,
       "stale": false,
