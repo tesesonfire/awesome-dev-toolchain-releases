@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T07:03:16.957Z",
+  "checked_at": "2026-12-18T18:18:55.221Z",
   "source": "GitHub REST API (api.github.com)；版本展示由 Shields.io 渲染",
   "repo": "tesesonfire/awesome-dev-toolchain-releases",
   "tool_count": 18,
@@ -117,9 +117,9 @@
     {
       "repo": "coreybutler/nvm-windows",
       "category": "版本管理器",
-      "tag": "v2.0.1",
-      "published_at": "2026-10-02T20:34:06Z",
-      "release_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.0.1",
+      "tag": "v2.1.0",
+      "published_at": "2026-12-18T17:40:33Z",
+      "release_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.1.0",
       "badge_url": "https://img.shields.io/github/v/release/coreybutler/nvm-windows?sort=semver&display_name=tag",
       "issue": null,
       "stale": false,
