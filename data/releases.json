@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T07:42:43.276Z",
+  "checked_at": "2026-12-26T18:17:13.882Z",
   "source": "GitHub REST API (api.github.com)；版本展示由 Shields.io 渲染",
   "repo": "tesesonfire/awesome-dev-toolchain-releases",
   "tool_count": 18,
@@ -194,9 +194,9 @@
     {
       "repo": "junegunn/fzf",
       "category": "通用 CLI",
-      "tag": "v0.76.0",
-      "published_at": "2026-12-14T13:05:08Z",
-      "release_url": "https://github.com/junegunn/fzf/releases/tag/v0.76.0",
+      "tag": "v0.77.0",
+      "published_at": "2026-12-26T15:57:30Z",
+      "release_url": "https://github.com/junegunn/fzf/releases/tag/v0.77.0",
       "badge_url": "https://img.shields.io/github/v/release/junegunn/fzf?sort=semver&display_name=tag",
       "issue": null,
       "stale": false,
